@@ -1,2 +1,3 @@
 a = 5
-print(a)
+c = 10
+print(a, c)
